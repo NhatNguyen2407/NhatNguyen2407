@@ -1,12 +1,8 @@
 {
   "username": "NhatNguyen2407",
-  "updated_at": "2026-11-28T10:48:13.525983+00:00",
+  "updated_at": "2026-11-29T10:53:56.753054+00:00",
   "source": "https://github.com/users/NhatNguyen2407/contributions",
   "days": [
-    {
-      "date": "2025-11-29",
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0
@@ -1461,6 +1457,10 @@
     },
     {
       "date": "2026-11-28",
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
       "level": 0
     }
   ]
